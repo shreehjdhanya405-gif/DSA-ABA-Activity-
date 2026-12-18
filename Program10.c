@@ -19,6 +19,8 @@ int main()
     for (i = 0; i < e; i++)
     {
         scanf("%d%d", &u, &v);
+
+        graph[u][v] = 1;
         graph[v][u] = 1;
     }
 
@@ -31,5 +33,6 @@ int main()
 
         printf("\n");
     }
+
     return 0;
 }
